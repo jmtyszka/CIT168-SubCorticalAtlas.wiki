@@ -12,6 +12,8 @@ Contribution to this project is very simple.
 
 In the following paragraphs, we provide more details on these steps.
 
+## Preparation
+
 ### Fork this project
 
 General information for how to fork a project, and what "forking" means, can be found here in the [GitHub User Documentation](https://help.github.com/articles/fork-a-repo/)
@@ -28,4 +30,21 @@ General information for how to fork a project, and what "forking" means, can be 
 ### Create Folder
 
 Next, create a folder in which you will store your anatomical labels.  This folder should be a subfolder to the Contributions folder in your fork of this repository, so that it will end up in the [Contributions](https://github.com/jmtyszka/CIT168-SubCorticalAtlas/tree/master/Contributions) folder after your fork has been merged with the main branch.
+
+## Anatomical Labeling 
+
+### Atlas Label Keys
+
+Please label your subcortical nucleus of interest according to the following key: [labels.txt](https://github.com/jmtyszka/CIT168-SubCorticalAtlas/blob/master/Contributions/labels.txt).  If no label exists for the nucleus you are interested in, please use a index number that is not already reserved within this file.  You can also contact us, to update the label file for you.
+
+### Tips for using itk-SNAP
+
+Here is what itk-SNAP will approximately look like while you are labeling:
+![Screenshot of itk-SNAP while labeling](https://github.com/jmtyszka/CIT168-SubCorticalAtlas/raw/master/Screenshots/itksnap_labeling_screenshot.png)
+
+* **Display Mode:** We recommend to simultaneously display T1w and T2w anatomical images, because tissue boundaries are more readily identified by taking information from both image contrasts into account. This can be done by loading the T1w image first (`File -> Open Main Image...`), and then adding the T2w image (`File -> Add Another Image...`).  Depending on your settings, you may then have to go to `Tools -> Layer Inspector`, identify the T2w image layer, and select `Display as: Separate Image`.
+
+* **Label Key:** Avoid a headache later, by immediately loading the correct label descriptions from the file [labels.txt](https://github.com/jmtyszka/CIT168-SubCorticalAtlas/blob/master/Contributions/labels.txt)
+
+* **Labeling tools:** You can either simply use the `Paintbrush Mode` for labeling, or the `Polygon Mode`. The polygon mode is very helpful for large nuclei.  In this mode, we recommend selecting `smooth curve`.  If you are in `Paintbrush Mode`, make sure to take advantage of `Brush Styles`, `Brush Sizes`, and `Brush Options`.
 
