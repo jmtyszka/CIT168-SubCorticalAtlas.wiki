@@ -31,6 +31,16 @@ General information for how to fork a project, and what "forking" means, can be 
 
 Next, create a folder in which you will store your anatomical labels.  This folder should be a subfolder to the Contributions folder in your fork of this repository, so that it will end up in the [Contributions](https://github.com/jmtyszka/CIT168-SubCorticalAtlas/tree/master/Contributions) folder after your fork has been merged with the main branch.
 
+
+### Add Signature
+
+We ask every contributor to add a file to the folder you create in the above step, containing two lines:
+
+> Name: J. Michael Tyszka
+
+> ORCID: 0000-0001-9342-9014
+
+
 ## Anatomical Labeling 
 
 ### Atlas Label Keys
