@@ -18,10 +18,9 @@ In the following paragraphs, we provide more details on these steps.
 
 General information for how to fork a project, and what "forking" means, can be found here in the [GitHub User Documentation](https://help.github.com/articles/fork-a-repo/)
 
-### Download the anatomical templates from the OSF project:
+### Download the eight validation templates from the OSF project:
 
-* [CIT168_T1w_700um.nii.gz](https://osf.io/hkjg5/)
-* [CIT168_T2w_700um.nii.gz](https://osf.io/w5pux/)
+* [CIT168_Labeling_Templates.zip](https://osf.io/pz96g/)
 
 ### Download the software for labeling anatomical regions:
 
