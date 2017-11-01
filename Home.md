@@ -58,3 +58,6 @@ Here is what itk-SNAP will approximately look like while you are labeling:
 
 * **Labeling tools:** You can either simply use the `Paintbrush Mode` for labeling, or the `Polygon Mode`. The polygon mode is very helpful for large nuclei.  In this mode, we recommend selecting `smooth curve`.  If you are in `Paintbrush Mode`, make sure to take advantage of `Brush Styles`, `Brush Sizes`, and `Brush Options`.
 
+## Merge
+
+When you are done labeling your subcortical nuclei in each of the validation templates, create a pull request for it to be included in the OSF project.
