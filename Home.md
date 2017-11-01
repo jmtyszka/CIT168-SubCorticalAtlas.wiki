@@ -33,7 +33,7 @@ Next, create a folder in which you will store your anatomical labels.  This fold
 
 ### Add Signature
 
-We ask every contributor to add a file to the folder you create in the above step, containing two lines:
+We ask every contributor to add a file (`id.txt`) to the folder you create in the above step, containing two lines:
 
 > Name: J. Michael Tyszka
 
