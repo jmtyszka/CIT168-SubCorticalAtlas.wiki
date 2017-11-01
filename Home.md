@@ -35,7 +35,7 @@ Next, create a folder in which you will store your anatomical labels.  This fold
 
 We ask every contributor to add a file (`id.txt`) to the folder you create in the above step, containing two lines:
 
-> Name: J. Michael Tyszka
+> Name: Tyszka, Julian Michael 
 
 > ORCID: 0000-0001-9342-9014
 
