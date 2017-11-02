@@ -59,9 +59,11 @@ Here is what itk-SNAP will approximately look like while you are labeling:
 
 ## Validation
 
-The `Scripts` folder contains the files necessary to perform quality control of your anatomical labels. 
+The [Atlas Kit](https://github.com/jmtyszka/atlaskit) contains the files necessary to perform quality control of your anatomical labels. 
 
-In order to create a [Atlas Report](https://osf.io/u946m/) of inter- and intra-rater reliabilities, first run the script `atlas.py` and the `atlas_report.py`. 
+Before you create a pull request, we ask you to first perform a quality control on your anatomical labels.  This is also helpful while you are in the process of labeling nuclei, and want to get an idea of your progress. 
+
+In particular, we recommend creating an [Atlas Report](https://osf.io/u946m/) of inter- and intra-rater reliability, first run the script `atlas.py` and the `atlas_report.py`. 
 
 
 ## Merge
