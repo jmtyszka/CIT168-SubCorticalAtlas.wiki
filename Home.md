@@ -46,6 +46,10 @@ We ask every contributor to add a file (`id.txt`) to the folder you create in th
 
 Please label your subcortical nucleus of interest according to the following key: [labels.txt](https://github.com/jmtyszka/CIT168-SubCorticalAtlas/blob/master/Contributions/labels.txt).  If no label exists for the nucleus you are interested in, please use a index number that is not already reserved within this file.  You can also contact us, to update the label file for you.
 
+### Region Delineation 
+
+Please refer to the page "Region Delineation" for labeling criteria.  You are also welcome to add yours for nuclei for which these have not been included yet.
+
 ### Tips for using itk-SNAP
 
 Here is what itk-SNAP will approximately look like while you are labeling:
