@@ -1,4 +1,4 @@
-Our primary reference for regional delineation was the online [Allen Institute Adult 34 year old human atlas](http://atlas.brain-map.org) with the third edition of the Mai-Paxinos-Voss atlas (2008) as a secondary reference. Tissue boundaries were characterized as either explicit, with clear contrast between neighboring regions, or implicit, where low tissue contrast forces the observer to use surrounding landmarks to estimate the boundary location when labeling.
+Our primary reference for regional delineation was the online [Allen Institute Adult 34 year old human atlas](http://atlas.brain-map.org) with the [Mai, Paxinos, Voss Atlas of the Human Brain (3rd Edition, 2008)](https://www.amazon.com/Atlas-Human-Brain-Juergen-Mai/dp/012373603X) as a secondary reference. Tissue boundaries were characterized as either explicit, with clear contrast between neighboring regions, or implicit, where low tissue contrast forces the observer to use surrounding landmarks to estimate the boundary location when labeling.
 
 
 ### Caudate Nucleus (Ca):
