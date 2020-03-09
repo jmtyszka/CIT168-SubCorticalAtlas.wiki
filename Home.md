@@ -48,7 +48,7 @@ Please label your subcortical nucleus of interest according to the following key
 
 ### Region Delineation 
 
-Please refer to the page "Region Delineation" for labeling criteria.  You are also welcome to add yours for nuclei for which these have not been included yet.
+Please refer to [Region Delineation](Region Delineation) for labeling criteria.  You are also welcome to add yours for nuclei for which these have not been included yet.
 
 ### Tips for using itk-SNAP
 
