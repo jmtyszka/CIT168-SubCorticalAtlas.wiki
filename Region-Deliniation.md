@@ -1,7 +1,7 @@
 Our primary reference for regional delineation was the online [Allen Institute Reference Human Brain Atlas (Adult, (34 Years)](http://atlas.brain-map.org/atlas?atlas=265297126#atlas=265297126&plate=112360888&structure=12251&x=29434.59375&y=52990.859375&zoom=-6&resolution=124.49&z=3) with the [Mai, Paxinos, Voss Atlas of the Human Brain (3rd Edition, 2008)](https://www.amazon.com/Atlas-Human-Brain-Juergen-Mai/dp/012373603X) as a secondary reference. Tissue boundaries were characterized as either explicit, with clear contrast between neighboring regions, or implicit, where low tissue contrast forces the observer to use surrounding landmarks to estimate the boundary location when labeling.
 
 ### Substantia Nigra (SN):
-Detailed guidance for labeling the SN (SNr and SNc) in the CIT168 T1w and T2w templates can be found here.
+Detailed guidance for labeling the SN (SNr and SNc) in the CIT168 T1w and T2w templates can be found [here](Documentation/Labeling_the_Substantia_Nigra.pdf).
 
 ### Caudate Nucleus (Ca):
 The Ca is hypointense in T1w and hyperintense in T2w templates with clear, high contrast boundaries at almost all points. The only exception is at it's low contrast ventral boundary with the nucleus accumbens (NAC). The current atlas includes the tail of the caudate as it travels caudally and ventrally around the lateral ventricle. 
